@@ -1,0 +1,15 @@
+*.pyc
+__pycache__/
+.env
+*.db
+node_modules/
+build/
+dist/
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+.DS_Store
+*.log
+.vscode/
+.idea/
